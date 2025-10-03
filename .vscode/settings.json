@@ -1,0 +1,11 @@
+{
+  "files.associations": { "*.c": "cpp" },
+  "C_Cpp.default.includePath": [
+    "${workspaceFolder}/stubs",
+    "${workspaceFolder}/stubs/classes"
+  ],
+  "C_Cpp.default.browse.path": [
+    "${workspaceFolder}/stubs",
+    "${workspaceFolder}/stubs/classes"
+  ]
+}
